@@ -57,6 +57,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <body>
 	<main>
 		<h1>Hotels</h1>
+		<div class='errors'>
+			<ul>
+				<?php foreach($errors as $error): ?>
+					<li><?= htmlspecialchars($error) ?></li>
+				<?php endforeach; ?>
+			</ul>
+		</div>
 		<form method='post'>
 			<label for="hotel_name">Hotel Name:</label><br>
 			<input type="text" id="hotel_name" name="hotel_name"><br>
